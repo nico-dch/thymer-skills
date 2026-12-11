@@ -1,0 +1,7 @@
+{
+  "ver": 1,
+  "name": "Starter App Plugin",
+  "icon": "puzzle",
+  "description": "Minimal AppPlugin starter with status bar item and command palette action.",
+  "custom": {}
+}

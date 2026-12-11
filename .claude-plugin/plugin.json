@@ -1,0 +1,6 @@
+{
+  "name": "thymer",
+  "description": "Agent skills for Thymer: Markdown Mirror, MCP & thymercli, Query Language & Collections, and Plugin SDK development.",
+  "version": "1.0.0",
+  "skills": "./skills"
+}

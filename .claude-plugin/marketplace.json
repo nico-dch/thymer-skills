@@ -1,0 +1,14 @@
+{
+  "name": "thymer-skills",
+  "owner": {
+    "name": "nico-dch"
+  },
+  "plugins": [
+    {
+      "name": "thymer",
+      "source": "./",
+      "description": "Agent skills for Thymer: Markdown Mirror, MCP & thymercli, Query Language & Collections, and Plugin SDK development.",
+      "version": "1.0.0"
+    }
+  ]
+}

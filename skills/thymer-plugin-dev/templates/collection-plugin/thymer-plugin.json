@@ -1,0 +1,12 @@
+{
+  "id": "yourname.starter-collection-plugin",
+  "name": "Starter Collection Plugin",
+  "author": "Your Name",
+  "version": "1.0.0",
+  "type": "collection",
+  "description": "Minimal CollectionPlugin with a Formula property and a custom view.",
+  "files": {
+    "config": "plugin.json",
+    "js": "plugin.js"
+  }
+}

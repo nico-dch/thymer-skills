@@ -1,0 +1,12 @@
+{
+  "id": "yourname.starter-app-plugin",
+  "name": "Starter App Plugin",
+  "author": "Your Name",
+  "version": "1.0.0",
+  "type": "global",
+  "description": "Minimal AppPlugin with command palette action, status bar item, and lifecycle cleanup.",
+  "files": {
+    "config": "plugin.json",
+    "js": "plugin.js"
+  }
+}

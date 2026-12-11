@@ -1,0 +1,46 @@
+{
+  "ver": 1,
+  "name": "All Active Work",
+  "item_name": "Item",
+  "icon": "layers-intersect",
+  "description": "Dynamic Collection starter aggregating records across source collections.",
+  "show_sidebar_items": false,
+  "show_cmdpal_items": true,
+  "sidebar_record_sort_field_id": "",
+  "sidebar_record_sort_dir": "asc",
+  "home": false,
+  "managed": {
+    "fields": false,
+    "views": false,
+    "sidebar": false
+  },
+  "fields": [
+    {
+      "id": "status_summary",
+      "label": "Status Summary",
+      "type": "dynamic",
+      "icon": "tag",
+      "active": true,
+      "many": false,
+      "read_only": true
+    }
+  ],
+  "views": [
+    {
+      "id": "view_all",
+      "label": "All Items",
+      "description": "Active records across collections",
+      "type": "table",
+      "icon": "table",
+      "shown": true,
+      "read_only": false,
+      "sort_field_id": null,
+      "sort_dir": "asc",
+      "group_by_field_id": null,
+      "field_ids": ["status_summary"],
+      "result_type": "document",
+      "source_collections": ["*"]
+    }
+  ],
+  "custom": {}
+}

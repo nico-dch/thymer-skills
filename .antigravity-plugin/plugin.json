@@ -1,0 +1,14 @@
+{
+  "name": "thymer-skills",
+  "displayName": "Thymer Skills",
+  "description": "Agent skills for Thymer covering Desktop Markdown Mirror, MCP & thymercli, Query Language & Collections, and Plugin SDK development.",
+  "version": "1.0.0",
+  "author": "nico-dch",
+  "homepage": "https://github.com/nico-dch/thymer-skills",
+  "repository": "https://github.com/nico-dch/thymer-skills",
+  "suggestedPrompts": [
+    "Build a Thymer CollectionPlugin with a Formula property and custom view",
+    "Write a Thymer query for overdue non-canceled tasks due in the next 14 days",
+    "Sync and batch-update my Thymer project notes using the right Mirror or MCP workflow"
+  ]
+}

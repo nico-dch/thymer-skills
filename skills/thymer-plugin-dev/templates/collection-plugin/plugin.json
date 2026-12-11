@@ -1,0 +1,91 @@
+{
+  "ver": 1,
+  "name": "Starter Projects",
+  "item_name": "Project",
+  "icon": "list-check",
+  "description": "CollectionPlugin starter with a Progress formula and custom Summary view.",
+  "show_sidebar_items": true,
+  "show_cmdpal_items": true,
+  "sidebar_record_sort_field_id": "status",
+  "sidebar_record_sort_dir": "asc",
+  "home": false,
+  "managed": {
+    "fields": false,
+    "views": false,
+    "sidebar": false
+  },
+  "fields": [
+    {
+      "id": "status",
+      "label": "Status",
+      "type": "choice",
+      "icon": "circle-dot",
+      "active": true,
+      "many": false,
+      "read_only": false,
+      "choices": [
+        { "id": "todo", "label": "To Do", "icon": "", "color": "9", "active": true },
+        { "id": "doing", "label": "In Progress", "icon": "", "color": "4", "active": true },
+        { "id": "done", "label": "Done", "icon": "", "color": "2", "active": true }
+      ]
+    },
+    {
+      "id": "completed",
+      "label": "Completed",
+      "type": "number",
+      "icon": "hash",
+      "active": true,
+      "many": false,
+      "read_only": false,
+      "number_format": "plain"
+    },
+    {
+      "id": "planned",
+      "label": "Planned",
+      "type": "number",
+      "icon": "hash",
+      "active": true,
+      "many": false,
+      "read_only": false,
+      "number_format": "plain"
+    },
+    {
+      "id": "progress",
+      "label": "Progress",
+      "type": "dynamic",
+      "icon": "percentage",
+      "active": true,
+      "many": false,
+      "read_only": true
+    }
+  ],
+  "views": [
+    {
+      "id": "view_table",
+      "label": "Table",
+      "description": "All projects",
+      "type": "table",
+      "icon": "table",
+      "shown": true,
+      "read_only": false,
+      "sort_field_id": null,
+      "sort_dir": "asc",
+      "group_by_field_id": null,
+      "field_ids": ["status", "completed", "planned", "progress"]
+    },
+    {
+      "id": "view_summary",
+      "label": "Summary",
+      "description": "Custom progress overview",
+      "type": "custom",
+      "icon": "chart-bar",
+      "shown": true,
+      "read_only": false,
+      "sort_field_id": null,
+      "sort_dir": "asc",
+      "group_by_field_id": null,
+      "field_ids": ["status", "progress"]
+    }
+  ],
+  "custom": {}
+}
